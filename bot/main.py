@@ -5,7 +5,7 @@ import config
 bot = Bot(token=config.TELEGRAM_TOKEN)
 dp = Dispatcher(bot)
 
-WEBAPP_URL = "https://yourdomain.onrender.com"  # замените на свой URL
+WEBAPP_URL = config.WEBAPP_URL
 
 @dp.message_handler(commands=['start'])
 async def start(message: types.Message):
